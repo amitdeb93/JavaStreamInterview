@@ -1,5 +1,6 @@
 1. Sort List of Employees by salary
 2. Calculate the average age of a list of Person objects using Java Stream
 3. Partition numbers in even and odd list
-4. Count occurrences of each element in a list
-5. Group employees by department and calculate average salary.
+4. Group a list of words by their length using Streams.
+5. Count occurrences of each element in a list
+6. Group employees by department and calculate average salary.
