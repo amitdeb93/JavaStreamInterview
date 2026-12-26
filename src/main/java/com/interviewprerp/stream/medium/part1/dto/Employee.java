@@ -3,11 +3,19 @@ package com.interviewprerp.stream.medium.part1.dto;
 public class Employee {
     private int id;
     private String name;
+    private String department;
     private int salary;
 
     public Employee(int id, String name, int salary){
         this.id = id;
         this.name = name;
+        this.salary = salary;
+    }
+
+    public Employee(int id, String name, String department, int salary){
+        this.id = id;
+        this.name = name;
+        this.department = department;
         this.salary = salary;
     }
 
@@ -33,6 +41,14 @@ public class Employee {
 
     public void setSalary(int salary) {
         this.salary = salary;
+    }
+
+    public String getDepartment() {
+        return department;
+    }
+
+    public void setDepartment(String department) {
+        this.department = department;
     }
 
     @Override
