@@ -2,9 +2,7 @@ package com.interviewprerp.stream.medium.part2;
 
 import com.interviewprerp.stream.medium.part1.dto.Employee;
 
-import java.util.Arrays;
-import java.util.List;
-import java.util.Map;
+import java.util.*;
 import java.util.stream.Collectors;
 
 public class HighestPaidByDept {
@@ -17,10 +15,10 @@ public class HighestPaidByDept {
                 new Employee(5, "Paul", "HR", 55000)
         );
 
-        Map<String, List<Employee>> collect = employees.stream()
+        Map<String, Optional<Employee>> collect = employees.stream()
                 .collect(Collectors.groupingBy(
                         Employee::getDepartment,
-                        Collectors.toList()
+                        Collectors.maxBy(Comparator.comparing(Employee::getSalary))
                 ));
 
         System.out.println(collect);
