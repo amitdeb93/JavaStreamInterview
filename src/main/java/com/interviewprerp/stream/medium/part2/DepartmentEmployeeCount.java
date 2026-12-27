@@ -31,5 +31,12 @@ public class DepartmentEmployeeCount {
                 .collect(Collectors.toList());
 
         System.out.println(list);
+
+        List<String> collect = map.entrySet().stream()
+                .filter(e -> e.getValue() > 2)
+                .map(Map.Entry::getKey)
+                .collect(Collectors.toList());
+
+        System.out.println(collect);
     }
 }
