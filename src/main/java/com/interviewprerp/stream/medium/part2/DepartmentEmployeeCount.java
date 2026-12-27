@@ -21,9 +21,15 @@ public class DepartmentEmployeeCount {
 
         );
 
-        Map<String, Long> collect = employees.stream()
+        Map<String, Long> map = employees.stream()
                 .collect(Collectors.groupingBy(Employee::getDepartment, Collectors.counting()));
 
-        System.out.println(collect);
+        System.out.println(map);
+
+        List<Map.Entry<String, Long>> list = map.entrySet().stream()
+                .filter(e -> e.getValue() > 2)
+                .collect(Collectors.toList());
+
+        System.out.println(list);
     }
 }
